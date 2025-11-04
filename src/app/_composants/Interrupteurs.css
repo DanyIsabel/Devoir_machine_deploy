@@ -1,0 +1,52 @@
+.etape-1 {
+  text-align: center;
+  color: #fff;
+  padding: 2.5rem 2rem;
+  background: linear-gradient(145deg, #0f0f0f, #1c1c1c);
+  border-radius: 16px;
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.2), 0 0 20px rgba(0, 255, 255, 0.1);
+  border: 2px solid #00fff0;
+}
+
+.interrupteurs-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.interrupteur {
+  width: 100px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #222;
+  border: 3px solid #00fff0;
+  border-radius: 12px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: #00fff0;
+  text-shadow: 0 0 6px #00fff0;
+  box-shadow: 0 4px 10px rgba(0, 255, 255, 0.4), 0 0 20px rgba(0, 255, 255, 0.2);
+}
+
+.interrupteur:hover {
+  box-shadow: 0 6px 20px rgba(0, 255, 255, 0.6), 0 0 25px rgba(0, 255, 255, 0.3);
+  background-color: #111;
+}
+
+.interrupteur.on {
+  background-color: #00fff0;
+  color: #0a0a0a;
+  text-shadow: 0 0 10px #00fff0;
+  box-shadow: 0 6px 20px rgba(0, 255, 255, 0.7), 0 0 25px rgba(0, 255, 255, 0.4);
+}
+
+.interrupteur.off {
+  background-color: #222;
+  color: #00fff0;
+  text-shadow: 0 0 6px #00fff0;
+}

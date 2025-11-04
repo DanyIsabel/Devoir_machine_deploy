@@ -1,0 +1,12 @@
+ /* Instructions de la machine à fusée */
+
+ /*1 Interrupteurs: Activer tous les interrupteurs avant de passer à la prochaine étape.  */
+
+ /*2  Faire monter une jauge de carburant à 100 % Vous devez cliquer sur un bouton “Remplir” plusieurs fois. */
+
+ /*3  Lancer la fusée après le décompte*/
+
+ /* Source son bouton 
+ https://pixabay.com/fr/sound-effects/search/button/?pagi=7
+ 
+ https://pixabay.com/fr/sound-effects/search/button/?pagi=13 */
